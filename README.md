@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=JERIN%20J&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20Full-Stack%20Engineer%20%7C%20Building%20Intelligent%2C%20Human-Centric%20Technology&descAlignY=62&descSize=16)](https://github.com/jerin81108)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=JERIN%20J&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20Full-Stack%20Engineer%20%7C%20Building%20Intelligent%2C%20Human-Centric%20Technology&descAlignY=62&descSize=16" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Engineer+%F0%9F%A4%96;Full-Stack+Developer+%7C+React+%2B+FastAPI;Flutter+%7C+Firebase+%7C+PyTorch+%7C+OpenCV;Building+Tech+That+Matters+%F0%9F%9A%80)](https://github.com/jerin81108)
 
@@ -254,4 +254,4 @@ print(me.motto())
 
 </div>
 
-[![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)](https://github.com/jerin81108)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
