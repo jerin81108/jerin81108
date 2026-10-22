@@ -7,7 +7,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=jerin81108&style=flat-square&color=70a5fd&label=Profile+Views)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jerin-j-91328a366)
 [![GitHub](https://img.shields.io/badge/GitHub-jerin81108-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jerin81108)
-[![Email](https://img.shields.io/badge/Email-jerin81108%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jerin81108@gmail.com)
+[![Email](https://img.shields.io/badge/Email-jerin81108%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jerin81108loco@gmail.com)
 
 </div>
 
