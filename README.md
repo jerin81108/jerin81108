@@ -202,15 +202,14 @@ print(me.motto())
 | | Achievement | Details |
 |:-:|:------------|:--------|
 | 🥇 | **Hackathon 2026 Participant** | Designed & submitted GreenPulse sustainability platform under strict time constraints |
-| 🎓 | **Oracle OCI Foundations Associate** | Oracle Certified — Cloud Infrastructure, 2025 |
 | 🥇 | **HackerRank SQL Gold Badge** | Top-tier SQL proficiency recognition |
 | 📜 | **HackerRank C# Certification** | Certified C# developer via HackerRank |
 | 🎨 | **UI/UX Design Workshop** | EPIX Workshop Certification |
 | ⚙️ | **Navitech Workshop Certificate** | Advanced Technical Training |
 | 💼 | **Internship Completion Certificate** | Professional Industry Training |
 | 🧩 | **Soft Skills & Personality Dev** | Professional Certification |
-| 📋 | **14+ Total Certifications** | Spanning AI, Cloud, Web Dev, and Professional Skills (2024–2026) |
-| 🚀 | **10+ Production Projects** | Built independently while maintaining CGPA 8.63 |
+| 📋 | **15+ Total Certifications** | Spanning AI, ML, Web Dev, and Professional Skills (2024–2026) |
+| 🚀 | **20+ Production Projects** | Built independently while maintaining CGPA 8.55 |
 | ⚡ | **AuraDrive V2X System** | <100ms hazard alert latency across multi-vehicle WebSocket network |
 | 📱 | **Civix App** | ~90% reduction in field data-entry lag via Firebase real-time sync |
 
